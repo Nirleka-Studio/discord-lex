@@ -2,10 +2,10 @@
 sr_id: "SR 101"
 title: "Charter of the Nirleka Studios Discord Server"
 abbreviation: "Server Charter"
-version: "4.0.0"
+version: "4.2.0"
 category: "Constitutional Law"
 enacted_date: "2026-08-11"
-last_amended: "2026-11-20"
+last_amended: "2026-11-30"
 authority: "The Director"
 ---
 
@@ -208,7 +208,9 @@ a. review appeals and void any administrative action or lower law that conflicts
 b. create or dissolve investigative and judicial committees as regulated by law.
 
 #### Art. 29 Appointment of the Secretary
-The Director may appoint or remove the Secretary.
+<sup>1</sup> When the position is vacant, the Director may nominate a member as Secretary, subject to approval by a Server-wide vote.
+
+<sup>2</sup> The candidate is appointed upon receiving a majority of votes cast. If the candidate is not approved, the Director may propose another member.
 
 ### Chapter 4: Referendums and Impeachment
 
@@ -290,7 +292,7 @@ The modification or enactment of laws must be publicly announced.
 ##### Art. 39 Limits
 An ordinance must not:
 a. contradict or amend the Charter or a law;
-b. create an offence or a penalty, or change a statutory penalty class;
+b. create or change an offence or a penalty;
 c. restrict a right guaranteed by the Charter or
 d. go beyond its scope or delegation.
 
