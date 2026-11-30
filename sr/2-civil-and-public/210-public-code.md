@@ -2,7 +2,7 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "4.0.0"
+version: "4.3.0"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
 last_amended: "2026-11-22"
@@ -84,7 +84,7 @@ Public and platform records are presumed to be true, unless their content is sho
 
 <sup>2</sup> The use of bad faith practices for acquiring evidence is prohibited, unless in circumstances allowed by law.
 
-<sup>3</sup> Where no sufficient evidence exists, an assumption must be made that favours the person against who is the subject of the assertion, unless the law or the circumstances require otherwise.
+<sup>3</sup> Where no sufficient evidence exists, the assumption must favour the person the assertion is made against, unless the law or the circumstances require otherwise.
 
 #### Chapter 3: Rules of Obligations and Duties
 
@@ -260,32 +260,32 @@ All content must have its access restricted in a way the content reasonably requ
 
 #### Chapter 2: Restricted Contents
 
-###### Art. 34 Other content
-Content is otherwise prohibited if it meets the special requirements that the following articles define.
+##### Art. 34 Special restrictions
+Content is further restricted if it meets the requirements defined in the following articles.
 
-###### Art. 35 Sensitive content
+##### Art. 35 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
 
 <sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
 
-###### Art. 36 Prohibited content
+##### Art. 36 Prohibited content
 <sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
 a. sexual arousal or gratification; or
 b. to shock, degrade, or glorify real suffering or harm.
 
 <sup>2</sup> Content that sexualises a minor is always prohibited, whatever its stated purpose.
 
-###### Art. 37 Restricted content
+##### Art. 37 Restricted content
 <sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 36, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
 <sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
 
-###### Art. 38 Content outside scope
+##### Art. 38 Content outside scope
 Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
 
-###### Art. 39 Presentation
+##### Art. 39 Presentation
 Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
 
 #### Chapter 3: Other Prohibited Contents
@@ -317,7 +317,9 @@ Every member must make a genuine effort to verify the truthfulness of a claim be
 #### Chapter 2: Affirmative Duties
 
 ##### Art. 44 Duty to report
-Every person has the duty to report unlawful actions or materials under real-world or Server laws to the appropriate competent authorities.
+<sup>1</sup> Every person has the duty to report serious unlawful actions or materials under applicable real-world or Server laws that they know of to the appropriate competent authorities.
+
+<sup>2</sup> This does not apply where reporting would incriminate them or place them at risk of harm.
 
 ##### Art. 45 Duty to help
 Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
