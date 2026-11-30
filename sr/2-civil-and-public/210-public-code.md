@@ -5,7 +5,7 @@ abbreviation: "Public Code"
 version: "4.3.0"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
-last_amended: "2026-11-22"
+last_amended: "2026-11-30"
 authority: "The Director"
 repeals: "ARCH 110"
 ---
