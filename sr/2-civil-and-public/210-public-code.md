@@ -57,7 +57,7 @@ decrees:
 ###### Art. 2 Presumption of honesty and good faith
 <sup>1</sup> Unless proven otherwise, a person is presumed to be acting honestly and in good faith when required by law.
 
-<sup>2</sup> This assumption does not apply if a person failed to act with the care and caution that the situation reasonably required.
+<sup>2</sup> This presumption does not apply if a person failed to act with the care and caution that the situation reasonably required.
 
 ##### Section 2: Applying and Interpreting the Law
 
