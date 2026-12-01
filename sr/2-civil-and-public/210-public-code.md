@@ -2,10 +2,10 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "4.3.0"
+version: "4.6.0"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
-last_amended: "2026-11-30"
+last_amended: "2026-12-01"
 authority: "The Director"
 repeals: "ARCH 110"
 ---
@@ -15,7 +15,7 @@ repeals: "ARCH 110"
 ## Preamble
 Welcome to Nirleka Studios.
 
-You might be reading this on our site, GitHub, or plain text, and you may notice we do not have a singular, long "rules" list compared to other Discord servers. Our rules here are named "laws".
+You might be reading this on our site, GitHub, or plain text, and you may notice we do not have a singular, long "rules" list compared to other Discord servers. Our rules here are named "laws". Most of the time you do not need to read all of them, but it is best to know basic stuff or else you may get confused over a warning, punishment, or measure.
 
 We operate on a rule of law, not rule of vibes. And we have separate laws governing and outlining procedures and matters to keep things tidy and to let members know what we do and to let Administrators know how to do their zero-salary job.
 
@@ -252,16 +252,16 @@ Every person must use Server facilities, systems, and processes as intended and 
 
 #### Chapter 1: General Principles
 
-###### Art. 32 Appropriateness of content
+##### Art. 32 Content
+Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
+
+##### Art. 33 Appropriateness of content
 All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
 
-###### Art. 33 Restriction of access
+##### Art. 34 Restriction of access
 All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
 
 #### Chapter 2: Restricted Contents
-
-##### Art. 34 Special restrictions
-Content is further restricted if it meets the requirements defined in the following articles.
 
 ##### Art. 35 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
