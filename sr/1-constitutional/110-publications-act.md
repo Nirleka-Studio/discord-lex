@@ -2,7 +2,7 @@
 sr_id: "SR 110"
 title: "The Publications Act"
 abbreviation: "PA"
-version: "1.0.0"
+version: "1.0.1"
 category: "Constitutional Law"
 enacted_date: "2026-12-05"
 last_amended: "2026-12-05"
@@ -41,8 +41,8 @@ A law is:
 a. Draft;
 b. In Force;
 c. Superseded;
-Repealed; or
-d. Void.
+d. Repealed; or
+e. Void.
 
 #### Art. 4 What is in force
 <sup>1</sup> The version of a law on the Default branch is the version in force, unless its status states otherwise.
