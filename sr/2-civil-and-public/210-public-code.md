@@ -204,3 +204,48 @@ An account is presumed to be fully owned and controlled by one natural person un
 [^1]: [SR 101](sr:101)
 [^2]: [SR 310](sr:310)
 [^3]: [SR 101](sr:101)
+
+## Part 3: Law of Obligations
+
+### Title 1: General Principles
+
+#### Chapter 1: Performing Obligations
+
+##### Art. 25 Validity of obligations
+<sup>1</sup> An obligation is void if its performance is objectively impossible, unlawful under Server or applicable real-world law, or contrary to good morals.
+
+<sup>2</sup> Where an obligation is only partially impossible, the remainder remains valid unless it is clear that the obligation would not have been established without the impossible part.
+
+##### Art. 26 Standard of performance and proportionality
+<sup>1</sup> Every valid obligation must be performed in good faith, competently, and to the extent reasonably possible under the circumstances.
+
+<sup>2</sup> A person is not required to perform an obligation to the extent that the effort, time, or technical burden required is grossly disproportionate to the legitimate interest of the person owed the duty.
+
+<sup>3</sup> Where full performance is disproportionate or partially impossible, the obligated person must perform the obligation to the greatest reasonable extent.
+
+##### Art. 27 Duty of cooperation
+<sup>1</sup> Where the performance of an obligation depends on information or action within the control of the person owed the duty, that person must cooperate in good faith.
+
+<sup>2</sup> If the person owed the duty fails to provide reasonable cooperation after being requested to do so, the obligated person is not in breach for any resulting delay or non-performance.
+
+##### Art. 28 Communication of facts
+A person is not bound by an obligation conditioned on knowledge of a fact unless that fact has been communicated clearly to them, or is otherwise apparent.
+
+##### Art. 29 Conflict of duties
+<sup>1</sup> Where two valid obligations conflict such that both cannot be fulfilled simultaneously, the person bound by them must weigh the competing interests in good faith and fulfill the obligation protecting the higher interest.
+
+<sup>2</sup> Obligations arising under applicable real-world law and the protection of fundamental safety take precedence over ordinary Server obligations.
+
+<sup>3</sup> Acting reasonably to resolve a conflict of duties in good faith does not constitute a breach of the subordinate obligation.
+
+##### Art. 30 Delegation of duties
+<sup>1</sup> Unless an obligation is strictly personal in nature, a person may fulfill it through another authorised person or an automated tool.
+
+<sup>2</sup> The delegating person remains responsible for ensuring that the delegate or tool is reasonably suited for the task.
+
+##### Art. 31 Availability
+<sup>1</sup> A person is released from performing an obligation for so long as they are reasonably unavailable from acting.
+
+<sup>2</sup> When availability resumes, the obligation must be performed without undue delay, unless its purpose has lapsed.
+
+<sup>3</sup> Where urgent action is required, another capable person may act in place of the unavailable person.
