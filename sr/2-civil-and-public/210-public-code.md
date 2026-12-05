@@ -205,43 +205,54 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 ### Title 1: General Provisions
 
+#### Chapter X: Source of Obligations
+
+##### Art. 25 Sources of obligations
+<sup>1</sup> Obligations arise from:
+a. a provision of law or Server policy;
+b. an agreement voluntarily entered into between persons;
+c. wrongful conduct that causes harm, loss, or disruption to another or to the Server; or
+d. the acquisition of a virtual asset, role, or benefit without valid legal ground.
+
+<sup>2</sup> Where no special provision governs a category of obligation, the general provisions of this Title apply.
+
 #### Chapter 1: Performing Obligations
 
-##### Art. 25 Validity of obligations
+##### Art. 26 Validity of obligations
 <sup>1</sup> An obligation is void if its performance is objectively impossible, unlawful under Server or applicable real-world law, or contrary to good morals.
 
 <sup>2</sup> Where an obligation is only partially impossible, the remainder remains valid unless it is clear that the obligation would not have been established without the impossible part.
 
-##### Art. 26 Standard of performance and proportionality
+##### Art. 27 Standard of performance and proportionality
 <sup>1</sup> Every valid obligation must be performed in good faith, competently, and to the extent reasonably possible under the circumstances.
 
 <sup>2</sup> A person is not required to perform an obligation to the extent that the effort, time, or technical burden required is grossly disproportionate to the legitimate interest of the person owed the duty.
 
 <sup>3</sup> Where full performance is disproportionate or partially impossible, the obligated person must perform the obligation to the greatest reasonable extent.
 
-##### Art. 27 Duty of cooperation
+##### Art. 28 Duty of cooperation
 <sup>1</sup> Where the performance of an obligation depends on information or action within the control of the person owed the duty, that person must cooperate in good faith.
 
 <sup>2</sup> If the person owed the duty fails to provide reasonable cooperation after being requested to do so, the obligated person is not in breach for any resulting delay or non-performance.
 
-##### Art. 28 Communication of facts
+##### Art. 29 Communication of facts
 A person is not bound by an obligation conditioned on knowledge of a fact unless that fact has been communicated clearly to them, or is otherwise apparent.
 
 #### Chapter 2: Persons Holding Obligations
 
-##### Art. 29 Conflict of duties
+##### Art. 30 Conflict of duties
 <sup>1</sup> Where two valid obligations conflict such that both cannot be fulfilled simultaneously, the person bound by them must weigh the competing interests in good faith and fulfill the obligation protecting the higher interest.
 
 <sup>2</sup> Obligations arising under applicable real-world law and the protection of fundamental safety take precedence over ordinary Server obligations.
 
 <sup>3</sup> Acting reasonably to resolve a conflict of duties in good faith does not constitute a breach of the subordinate obligation.
 
-##### Art. 30 Delegation of duties
+##### Art. 31 Delegation of duties
 <sup>1</sup> Unless an obligation is strictly personal in nature, a person may fulfill it through another authorised person or an automated tool.
 
 <sup>2</sup> The delegating person remains responsible for ensuring that the delegate or tool is reasonably suited for the task.
 
-##### Art. 31 Availability
+##### Art. 32 Availability
 <sup>1</sup> A person is released from performing an obligation for so long as they are reasonably unavailable from acting.
 
 <sup>2</sup> When availability resumes, the obligation must be performed without undue delay, unless its purpose has lapsed.
@@ -254,79 +265,79 @@ A person is not bound by an obligation conditioned on knowledge of a fact unless
 
 ##### Section 1: Dignity
 
-###### Art. 32 Human dignity
+###### Art. 33 Human dignity
 Every person must respect the human dignity of others.
 
 ##### Section 2: The Community and Server
 
-###### Art. 33 Consideration for the community
+###### Art. 34 Consideration for the community
 <sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
 
 <sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
 
-###### Art. 34 Use of Server facilities and systems
+###### Art. 35 Use of Server facilities and systems
 Every person must use Server facilities, systems, and processes as intended and in good faith.
 
 #### Chapter 2: Representation and Honesty
 
-##### Art. 35 Representation of facts
+##### Art. 36 Representation of facts
 <sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
 
 <sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
 
 <sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
 
-##### Art. 36 Reliance on claims
+##### Art. 37 Reliance on claims
 Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
 
 #### Chapter 3: Contents
 
 ##### Section 1: General Principles
 
-###### Art. 37 Content
+###### Art. 38 Content
 Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
 
-###### Art. 38 Appropriateness of content
+###### Art. 39 Appropriateness of content
 All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
 
-###### Art. 39 Restriction of access
+###### Art. 40 Restriction of access
 All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
 
 ##### Section 2: Restricted Contents
 
-###### Art. 40 Sensitive content
+###### Art. 41 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
 
 <sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
 
-###### Art. 41 Prohibited content
+###### Art. 42 Prohibited content
 <sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
 a. sexual arousal or gratification; or
 b. to shock, degrade, or glorify real suffering or harm.
 
 <sup>2</sup> Content that sexualises a minor is always prohibited.
 
-###### Art. 42 Restricted content
-<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 41, may be shared only:
+###### Art. 43 Restricted content
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 42, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
 <sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
 
-###### Art. 43 Content outside scope
+###### Art. 44 Content outside scope
 Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
 
-###### Art. 44 Presentation
+###### Art. 45 Presentation
 Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
 
 ##### Section 3: Other Prohibited Contents
 
-###### Art. 45 Prohibition of destructive and illegal materials
+###### Art. 46 Prohibition of destructive and illegal materials
 <sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
 
 <sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
 
-###### Art. 46 Protection of devices and data
+###### Art. 47 Protection of devices and data
 <sup>1</sup> A person must not create, distribute, or facilitate any material intended or likely to compromise the security, operation, or access controls of another person's system or data.
 
 <sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
