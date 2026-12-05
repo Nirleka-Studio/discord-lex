@@ -2,7 +2,7 @@
 sr_id: "SR 311"
 title: "Penal Procedure Code"
 abbreviation: "ProNaCo, PPC"
-version: "DRAFT 2.22.2"
+version: "2.22.2"
 category: "Penal Law"
 enacted_date: "2026-09-10"
 last_amended: "2026-11-21"
@@ -246,7 +246,7 @@ c. an automated system such as bots.
 ##### Art. 32 Banishment to the Void
 An enforcing authority banishes a member by stripping all of their roles and giving them only the `@Banished to the Void` role.
 
-##### Art. 34 Offending accounts and profiles
+##### Art. 33 Offending accounts and profiles
 <sup>1</sup> Any content that is not technically possible to delete may include:
 a. profile picture;
 b. profile banner; or
@@ -267,7 +267,7 @@ the account must be banned immediately.
 
 #### Section 1: Assets Acquired Through Unlawful Means
 
-##### Art. 35 Managing authority of Server assets
+##### Art. 34 Managing authority of Server assets
 The managing authority obliged to seize assets from other members and return it to its rightful owners are:
 a. The Director;
 b. The Head Administrator; and
@@ -277,12 +277,12 @@ c. The Senior Administrators.
 
 #### Section 1: In General
 
-##### Art. 36 Liabilities on complaints
+##### Art. 35 Liabilities on complaints
 Where an offender commits an offence that requires a complaint for a punishment to be imposed, the enforcing authorities must not punish the offender.
 
 #### Section 2: Filing Complaints
 
-##### Art. 37 Filing a complaint
+##### Art. 36 Filing a complaint
 <sup>1</sup> A complaint is filed by a person to an enforcing authority.
 
 <sup>2</sup> A complaint must clearly state:
@@ -290,72 +290,72 @@ a. the offender;
 b. the offence committed; and
 c. whether complainant wants to punish the offender or not.
 
-##### Art. 38 Defects in a complaint
+##### Art. 37 Defects in a complaint
 <sup>1</sup> Minor defects in a complaint does not deem it void immediately.
 
 <sup>2</sup> The enforcing authorities must make reasonable effort to understand the complaint and act on their duties.
 
 #### Section 3: Who May File
 
-##### Art. 39 Offences against a person
+##### Art. 38 Offences against a person
 Where an offence is directed against a specific member, only the member directly affected by it may file a complaint.
 
-##### Art. 40 Filing on behalf
+##### Art. 39 Filing on behalf
 A member directly affected who cannot file a complaint themselves may authorise another member to file it on their behalf.
 
-##### Art. 41 Offences in shared spaces
+##### Art. 40 Offences in shared spaces
 Where an offence disrupts or affects a shared space, any member who witnessed it or was affected by it may file a complaint.
 
-##### Art. 42 Slurs
+##### Art. 41 Slurs
 <sup>1</sup> Where the offence is the use of a slur, any member who was exposed to it may file a complaint.
 
 <sup>2</sup> If several complaints are filed, the complaint of a member belonging to the group targeted by the slur must be given particular weight when determining the penalty.
 
-##### Art. 43 Role of the enforcing authorities
+##### Art. 42 Role of the enforcing authorities
 <sup>1</sup> Members of the enforcing authorities must not file a complaint in their official capacity or open proceedings on their own initiative for an offence that requires a complaint.
 
 <sup>2</sup> If they observe such an offence, they may relay it to the persons entitled to file and must inform them of their right to file.
 
-##### Art. 44 Doubt about entitlement
+##### Art. 43 Doubt about entitlement
 Where it is doubtful whether a person is entitled to file a complaint, the enforcing authority must decide in favour of admitting it.
 
-##### Art. 45 Joint handling
+##### Art. 44 Joint handling
 Complaints concerning the same offence by the same offender are handled together in a single proceeding.
 
 #### Section 4: Deadlines
 
-##### Art. 47 Deadline for filing
+##### Art. 45 Deadline for filing
 <sup>1</sup> A complaint must be filed within 30 days after the complainant learned of the offence and the offender.
 
 <sup>2</sup> In any case, a complaint must be filed before the limitation period expires.
 
-##### Art. 48 Late complaints
+##### Art. 46 Late complaints
 The enforcing authority may admit a late complaint if the complainant was prevented from filing in time through no fault of their own, in particular because they were timed out or banned.
 
 #### Section 5: Withdrawal
 
-##### Art. 49 Withdrawal of a complaint
+##### Art. 47 Withdrawal of a complaint
 <sup>1</sup> A complainant may withdraw a complaint at any time before the decision is final.
 
 <sup>2</sup> A withdrawal ends the proceedings, and the offender must not be punished for the offence.
 
 <sup>3</sup> A withdrawn complaint must not be filed again for the same offence.
 
-##### Art. 50 Withdrawal after a final decision
+##### Art. 48 Withdrawal after a final decision
 A withdrawal has no effect on a penalty already imposed by a final decision.
 
-##### Art. 51 Free withdrawal
+##### Art. 49 Free withdrawal
 The enforcing authority must verify that the withdrawal was made freely and not as a result of pressure, coercion or promise of benefit. If it finds otherwise, the withdrawal is void.
 
-##### Art. 52 Withdrawal in shared spaces
+##### Art. 50 Withdrawal in shared spaces
 Where the offence affects a shared space, a withdrawal by one complainant does not affect the complaints of the others.
 
 #### Section 6: Protection of the Complainant
 
-##### Art. 53 Confidentiality
+##### Art. 51 Confidentiality
 The enforcing authorities must not disclose the identity of the complainant to the offender or to third parties unless this is necessary for the proceedings or the complainant consents.
 
-##### Art. 54 No disadvantage
+##### Art. 52 No disadvantage
 A person who files a complaint in good faith must not be disadvantaged for doing so.
 
 ## Annex 1
