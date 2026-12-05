@@ -2,10 +2,10 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "4.6.0"
+version: "DRAFT 4.9.0"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
-last_amended: "2026-12-01"
+last_amended: "2026-12-05"
 authority: "The Director"
 repeals: "ARCH 110"
 ---
@@ -305,14 +305,14 @@ Content does not lose its character because it is presented as humour, fiction, 
 #### Chapter 1: Representation and Honesty
 
 ##### Art. 42 Representation of facts
-<sup>1</sup> Every member must represent a factual claim truthfully.
+<sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
 
-<sup>2</sup> Every member must make a genuine effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
+<sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
 
 <sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
 
 ##### Art. 43 Reliance on claims
-Every member must make a genuine effort to verify the truthfulness of a claim before committing an act based on that claim.
+Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
 
 #### Chapter 2: Affirmative Duties
 
