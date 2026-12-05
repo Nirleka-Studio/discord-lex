@@ -201,13 +201,9 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 <sup>2</sup> Where no special provisions exist for agents, they are subject to the provisions governing accounts.
 
-[^1]: [SR 101](sr:101)
-[^2]: [SR 310](sr:310)
-[^3]: [SR 101](sr:101)
-
 ## Part 3: Law of Obligations
 
-### Title 1: General Principles
+### Title 1: General Provisions
 
 #### Chapter 1: Performing Obligations
 
@@ -231,6 +227,8 @@ An account is presumed to be fully owned and controlled by one natural person un
 ##### Art. 28 Communication of facts
 A person is not bound by an obligation conditioned on knowledge of a fact unless that fact has been communicated clearly to them, or is otherwise apparent.
 
+#### Chapter 2: Persons Holding Obligations
+
 ##### Art. 29 Conflict of duties
 <sup>1</sup> Where two valid obligations conflict such that both cannot be fulfilled simultaneously, the person bound by them must weigh the competing interests in good faith and fulfill the obligation protecting the higher interest.
 
@@ -249,3 +247,90 @@ A person is not bound by an obligation conditioned on knowledge of a fact unless
 <sup>2</sup> When availability resumes, the obligation must be performed without undue delay, unless its purpose has lapsed.
 
 <sup>3</sup> Where urgent action is required, another capable person may act in place of the unavailable person.
+
+### Title 2: Standards of Conduct
+
+#### Chapter 1: General Provisions
+
+##### Section 1: Dignity
+
+###### Art. 32 Human dignity
+Every person must respect the human dignity of others.
+
+##### Section 2: The Community and Server
+
+###### Art. 33 Consideration for the community
+<sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
+
+<sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
+
+###### Art. 34 Use of Server facilities and systems
+Every person must use Server facilities, systems, and processes as intended and in good faith.
+
+#### Chapter 2: Representation and Honesty
+
+##### Art. 35 Representation of facts
+<sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
+
+<sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
+
+<sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
+
+##### Art. 36 Reliance on claims
+Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
+
+#### Chapter 3: Contents
+
+##### Section 1: General Principles
+
+###### Art. 37 Content
+Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
+
+###### Art. 38 Appropriateness of content
+All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
+
+###### Art. 39 Restriction of access
+All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
+
+##### Section 2: Restricted Contents
+
+###### Art. 40 Sensitive content
+<sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
+
+<sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
+
+###### Art. 41 Prohibited content
+<sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
+a. sexual arousal or gratification; or
+b. to shock, degrade, or glorify real suffering or harm.
+
+<sup>2</sup> Content that sexualises a minor is always prohibited.
+
+###### Art. 42 Restricted content
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 36, may be shared only:
+a. in a designated facility, where its character is principally sexual or intimate; or
+b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
+
+<sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
+
+###### Art. 43 Content outside scope
+Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
+
+###### Art. 44 Presentation
+Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
+
+##### Section 3: Other Prohibited Contents
+
+###### Art. 45 Prohibition of destructive and illegal materials
+<sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
+
+<sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
+
+###### Art. 46 Protection of devices and data
+<sup>1</sup> A person must not create, distribute, or facilitate any material intended or likely to compromise the security, operation, or access controls of another person's system or data.
+
+<sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
+
+[^1]: [SR 101](sr:101)
+[^2]: [SR 310](sr:310)
+[^3]: [SR 101](sr:101)
