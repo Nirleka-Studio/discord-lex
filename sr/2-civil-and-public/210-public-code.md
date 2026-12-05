@@ -307,7 +307,7 @@ b. to shock, degrade, or glorify real suffering or harm.
 <sup>2</sup> Content that sexualises a minor is always prohibited.
 
 ###### Art. 42 Restricted content
-<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 36, may be shared only:
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 41, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
