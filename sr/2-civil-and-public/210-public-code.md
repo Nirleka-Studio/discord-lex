@@ -205,7 +205,7 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 ### Title 1: General Provisions
 
-#### Chapter X: Source of Obligations
+#### Chapter 1: Source of Obligations
 
 ##### Art. 25 Sources of obligations
 <sup>1</sup> Obligations arise from:
@@ -216,7 +216,7 @@ d. the acquisition of a virtual asset, role, or benefit without valid legal grou
 
 <sup>2</sup> Where no special provision governs a category of obligation, the general provisions of this Title apply.
 
-#### Chapter 1: Performing Obligations
+#### Chapter 2: Performing Obligations
 
 ##### Art. 26 Validity of obligations
 <sup>1</sup> An obligation is void if its performance is objectively impossible, unlawful under Server or applicable real-world law, or contrary to good morals.
@@ -238,7 +238,7 @@ d. the acquisition of a virtual asset, role, or benefit without valid legal grou
 ##### Art. 29 Communication of facts
 A person is not bound by an obligation conditioned on knowledge of a fact unless that fact has been communicated clearly to them, or is otherwise apparent.
 
-#### Chapter 2: Persons Holding Obligations
+#### Chapter 3: Persons Holding Obligations
 
 ##### Art. 30 Conflict of duties
 <sup>1</sup> Where two valid obligations conflict such that both cannot be fulfilled simultaneously, the person bound by them must weigh the competing interests in good faith and fulfill the obligation protecting the higher interest.
