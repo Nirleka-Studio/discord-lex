@@ -54,10 +54,10 @@ decrees:
 
 <sup>2</sup> The manifest abuse of a right is not protected by law.
 
-###### Art. 2 Presumption of honesty and good faith
-<sup>1</sup> Unless proven otherwise, a person is presumed to be acting honestly and in good faith when required by law.
+###### Art. 2 Presumption of good faith
+<sup>1</sup> Unless proven otherwise, a person is presumed to be acting in good faith when required by law.
 
-<sup>2</sup> This presumption does not apply if a person failed to act with the care and caution that the situation reasonably required.
+<sup>2</sup> This presumption does not apply if a person failed to act with the care and caution that the circumstance reasonably required.
 
 ##### Section 2: Applying and Interpreting the Law
 
@@ -68,7 +68,7 @@ decrees:
 
 <sup>3</sup> In doing so, the judicial authority must consider established legal doctrine and precedent.
 
-###### Art. 4 Administrative discretion
+###### Art. 4 Discretion
 When a law gives an interpreting authority the discretion to make its own judgment, asks it to weigh the situation, or requires a good reason to act, the interpreting authority must decide fairly and reasonably based on the circumstances of the case.
 
 #### Chapter 2: Rules of Evidence
@@ -76,7 +76,7 @@ When a law gives an interpreting authority the discretion to make its own judgme
 ##### Art. 5 Burden of proof
 Any person who asserts a fact to establish a right has the burden of proving that fact, unless the law provides otherwise.
 
-##### Art. 6 Proof by public document
+##### Art. 6 Proof by public records
 Public and platform records are presumed to be true, unless their content is shown to be incorrect.
 
 ##### Art. 7 Acquiring evidence
@@ -89,7 +89,7 @@ Public and platform records are presumed to be true, unless their content is sho
 #### Chapter 3: Rules of Obligations and Duties
 
 ##### Art. 8 Invalid obligations
-<sup>1</sup> An obligation is invalid if it is impossible, unlawful under Server or real-world law, or contrary to good morals.
+<sup>1</sup> An obligation is invalid if it is impossible, unlawful under Server or applicable real-world law, or contrary to good morals.
 
 <sup>2</sup> Every other obligation must be performed competently and with reasonable effort.
 
@@ -177,45 +177,6 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 <sup>2</sup> Self-admission or credible evidence of being under the minimum platform age invalidates membership immediately.
 
-### Title 2: Legal Entities
-
-#### Chapter 1: General Principles
-
-##### Art. 21 Legal entity
-<sup>1</sup> A legal entity is any non-human entity, automated process, or external integration operating on or interacting with the Server through a technical interface.
-
-<sup>2</sup> Legal entities do not possess personality rights, membership standing, or independent legal capacity under this Code unless expressly granted by law.
-
-##### Art. 22 Prohibition of impersonation
-A legal entity must not be used to impersonate another natural person or mislead others into assuming it is a natural person.
-
-##### Art. 23 Authorisation and admission
-<sup>1</sup> No legal entity may be introduced to, integrated with, or operated within the Server without the prior authorisation of a competent administrative authority.
-
-<sup>2</sup> Authorisation is granted for a specific functional purpose and may be modified, suspended, or revoked at any time without prior notice.
-
-##### Art. 24 Attribution of conduct and liability
-<sup>1</sup> A legal entity cannot bear personal culpability. All actions made by a legal entity are legally attributed to the natural person who owns, deploys, configures, or controls it.
-
-<sup>2</sup> Where a legal entity is operated on behalf of the Server or its administration, liability for malfunction or unintended harm is governed by the rules on administrative acts, provided the operator acted in good faith and with reasonable care.
-
-#### Chapter 2: Categories of Legal Entities
-
-##### Section 1: Persistent Entities
-
-###### Art. 25 Definition and scope
-A persistent entity is a legal entity possessing a distinct identity, profile, or continuous presence within the Server capable of receiving, processing, or responding to interactions over time.
-
-###### Art. 26 Scope of permissions
-<sup>1</sup> A persistent entity may only be granted the minimum permissions strictly necessary to perform its authorised function.
-
-<sup>2</sup> A persistent entity must not be used to circumvent restrictions or obligations placed upon its operator or any other person.
-
-##### Section 2: Unidirectional Interfaces
-
-###### Art. 27 Definition and scope
-A unidirectional interface is a technical endpoint or automated conduit that transmits information or executes predefined actions into the Server from an external source without possessing an independent member presence.
-
 ---
 
 ## Part 3: Conduct of Persons
@@ -224,12 +185,12 @@ A unidirectional interface is a technical endpoint or automated conduit that tra
 
 #### Chapter 1: Dignity
 
-##### Art. 28 Human dignity
+##### Art. 21 Human dignity
 Every person must respect the human dignity of another.
 
 #### Chapter 2: Responsibility and Culpability
 
-##### Art. 29 Responsibility
+##### Art. 22 Responsibility
 <sup>1</sup> Every person is responsible for conduct on and outside the Server.
 
 <sup>2</sup> This includes what can be accessed by other members through their presence in the Server.
@@ -238,64 +199,64 @@ Every person must respect the human dignity of another.
 
 #### Chapter 3: The Community
 
-##### Art. 30 Consideration for the community
+##### Art. 23 Consideration for the community
 <sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
 
 <sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
 
 #### Chapter 4: Use of Server Facilities and Systems
 
-##### Art. 31 In general
+##### Art. 24 In general
 Every person must use Server facilities, systems, and processes as intended and in good faith.
 
 ### Title 2: Contents
 
 #### Chapter 1: General Principles
 
-##### Art. 32 Content
+##### Art. 25 Content
 Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
 
-##### Art. 33 Appropriateness of content
+##### Art. 26 Appropriateness of content
 All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
 
-##### Art. 34 Restriction of access
+##### Art. 27 Restriction of access
 All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
 
 #### Chapter 2: Restricted Contents
 
-##### Art. 35 Sensitive content
+##### Art. 28 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
 
 <sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
 
-##### Art. 36 Prohibited content
+##### Art. 29 Prohibited content
 <sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
 a. sexual arousal or gratification; or
 b. to shock, degrade, or glorify real suffering or harm.
 
 <sup>2</sup> Content that sexualises a minor is always prohibited, whatever its stated purpose.
 
-##### Art. 37 Restricted content
-<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 36, may be shared only:
+##### Art. 30 Restricted content
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 29, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
 <sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
 
-##### Art. 38 Content outside scope
+##### Art. 31 Content outside scope
 Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
 
-##### Art. 39 Presentation
+##### Art. 32 Presentation
 Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
 
 #### Chapter 3: Other Prohibited Contents
 
-##### Art. 40 Prohibition of destructive and illegal materials
+##### Art. 33 Prohibition of destructive and illegal materials
 <sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
 
 <sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
 
-##### Art. 41 Protection of devices and data
+##### Art. 34 Protection of devices and data
 <sup>1</sup> A person must not create, distribute, or facilitate any material intended or likely to compromise the security, operation, or access controls of another person's system or data.
 
 <sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
@@ -304,27 +265,27 @@ Content does not lose its character because it is presented as humour, fiction, 
 
 #### Chapter 1: Representation and Honesty
 
-##### Art. 42 Representation of facts
+##### Art. 35 Representation of facts
 <sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
 
 <sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
 
 <sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
 
-##### Art. 43 Reliance on claims
+##### Art. 36 Reliance on claims
 Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
 
 #### Chapter 2: Affirmative Duties
 
-##### Art. 44 Duty to report
+##### Art. 37 Duty to report
 <sup>1</sup> Every person has the duty to report serious unlawful actions or materials under applicable real-world or Server laws that they know of to the appropriate competent authorities.
 
 <sup>2</sup> This does not apply where reporting would incriminate them or place them at risk of harm.
 
-##### Art. 45 Duty to help
+##### Art. 38 Duty to help
 Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
 
-##### Art. 46 Duty to touch grass
+##### Art. 39 Duty to touch grass
 <sup>1</sup> Every person has an ongoing duty to disengage periodically from the Server and the global digital infrastructure.
 
 <sup>2</sup> Fulfilment of this duty requires active participation in real-world maintenance, including the obligation to:
