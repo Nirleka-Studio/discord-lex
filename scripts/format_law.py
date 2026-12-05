@@ -18,6 +18,17 @@ What it does
      number) are left alone and reported. References followed by "of <other
      document>" (e.g. "Article 32 of the Server Charter") are never touched.
 
+Inserted articles (--keep-inserted)
+  An inserted article is one whose number is digits followed by letters
+  (1a, 1ab, 1c). With --keep-inserted such articles
+    - are left exactly as written (heading line untouched),
+    - do not use up a sequential number (1, 1a, 1ab, 2 stays 1, 1a, 1ab, 2),
+    - keep their cross references unchanged,
+    - trigger a warning if the number before the letters no longer matches
+      the article they now follow (e.g. "2a" sitting after a new Art. 3).
+  Paragraphs inside them are still renumbered (use --no-paragraphs to stop).
+  Part / Title / Chapter / Section headings are not affected by this flag.
+
 Usage
   python format_law.py draft.md              # print result to stdout
   python format_law.py draft.md -i           # rewrite the file in place
@@ -26,6 +37,7 @@ Usage
   python format_law.py draft.md --check      # exit 1 if anything would change
 
 Options
+  --keep-inserted   do not touch inserted articles (1a, 1ab, 1c)
   --no-refs         do not rewrite cross references
   --no-paragraphs   do not renumber <sup>n</sup> paragraph markers
 """
@@ -42,12 +54,13 @@ ARTICLE = re.compile(r"^Art\.\s*(?P<num>[^\s\[]+)(?P<fn>(?:\[\^[^\]]+\])*)(?P<re
 STRUCT = re.compile(
     r"^(?P<kind>[A-Za-z]+)\s+(?P<num>\d+[A-Za-z]?|X{2,})(?P<rest>(?:\s.*|[:.\-].*)?)$"
 )
+INSERTED = re.compile(r"^\d+[A-Za-z]+$")
 PARA = re.compile(r"^<sup>\d+</sup>")
 FOOTNOTE_DEF = re.compile(r"^\[\^[^\]]+\]:")
 FENCE = re.compile(r"^\s*(```|~~~)")
 REF = re.compile(
     r"\b(?P<lead>Arts?\.|Articles?)\s+"
-    r"(?P<nums>\d+[a-z]?(?:\s*(?:,|and|or|to|-|\u2013)\s*\d+[a-z]?)*)"
+    r"(?P<nums>\d+[a-z]*(?:\s*(?:,|and|or|to|-|\u2013)\s*\d+[a-z]*)*)"
     r"(?P<tail>(?:,?\s*paragraphs?\s+\d+)?\s+of\s+(?!this\b)[^.;,\n]*)?"
 )
 
@@ -78,7 +91,7 @@ def classify(line):
     return None, None
 
 
-def format_law(text, do_refs=True, do_paras=True):
+def format_law(text, do_refs=True, do_paras=True, keep_inserted=False):
     lines = text.split("\n")
     front, body = split_frontmatter(lines)
     log, warnings = [], []
@@ -88,6 +101,7 @@ def format_law(text, do_refs=True, do_paras=True):
     counters = [0] * 5  # index 1..4
     art_n = 0
     old_to_new = {}  # old article number -> [new numbers]
+    inserted_keys = set()  # lowercase labels of inserted articles (kept as is)
     in_fence = False
     offset = len(front)
 
@@ -104,8 +118,22 @@ def format_law(text, do_refs=True, do_paras=True):
         kind, m = classify(line)
         if kind == "article":
             h, a = m
-            art_n += 1
             old = a.group("num")
+
+            if keep_inserted and INSERTED.match(old):
+                key = old.lower()
+                old_to_new.setdefault(key, []).append(old)
+                inserted_keys.add(key)
+                base = int(re.match(r"\d+", old).group(0))
+                if base != art_n:
+                    warnings.append(
+                        f"line {lineno}: Art. {old} now follows Art. {art_n}, "
+                        f"not Art. {base}; rename it by hand if needed"
+                    )
+                out.append(line)
+                continue
+
+            art_n += 1
             old_to_new.setdefault(old.lower(), []).append(art_n)
             new_text = f"Art. {art_n}{a.group('fn')}{a.group('rest')}"
             new_line = f"{h.group('hashes')}{h.group('sp')}{new_text}"
@@ -168,16 +196,19 @@ def format_law(text, do_refs=True, do_paras=True):
                     return m.group(0)
 
                 def one(n):
-                    news = old_to_new.get(n.group(0).lower())
+                    key = n.group(0).lower()
+                    news = old_to_new.get(key)
                     if not news:
                         warnings.append(f"line {lineno}: reference to Art. {n.group(0)} (not found)")
                         return n.group(0)
                     if len(news) > 1:
                         warnings.append(f"line {lineno}: reference to Art. {n.group(0)} is ambiguous")
                         return n.group(0)
+                    if key in inserted_keys:  # inserted article: label never changes
+                        return n.group(0)
                     return str(news[0])
 
-                nums = re.sub(r"\d+[a-z]?", one, m.group("nums"))
+                nums = re.sub(r"\d+[a-z]*", one, m.group("nums"))
                 if nums != m.group("nums"):
                     log.append(f"line {lineno}: ref {m.group('lead')} {m.group('nums')} -> {nums}")
                 return f"{m.group('lead')} {nums}"
@@ -195,6 +226,8 @@ def main():
     ap.add_argument("-o", "--output")
     ap.add_argument("--diff", action="store_true")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--keep-inserted", action="store_true",
+                    help="do not touch inserted articles (1a, 1ab, 1c)")
     ap.add_argument("--no-refs", action="store_true")
     ap.add_argument("--no-paragraphs", action="store_true")
     args = ap.parse_args()
@@ -203,7 +236,10 @@ def main():
         original = f.read()
 
     result, log, warnings = format_law(
-        original, do_refs=not args.no_refs, do_paras=not args.no_paragraphs
+        original,
+        do_refs=not args.no_refs,
+        do_paras=not args.no_paragraphs,
+        keep_inserted=args.keep_inserted,
     )
     changed = result != original
 
