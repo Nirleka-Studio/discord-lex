@@ -291,6 +291,30 @@ Content does not lose its character because it is presented as humour, fiction, 
 
 <sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
 
+#### Chapter 4: Affirmative Duties
+
+##### Art. 41 Duty to report
+<sup>1</sup> Every person has the duty to report serious unlawful actions or materials under applicable real-world or Server laws that they know of to the appropriate competent authorities.
+
+<sup>2</sup> This does not apply where reporting would incriminate them or place them at risk of harm.
+
+##### Art. 42 Duty to help
+Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
+
+##### Art. 43 Duty to touch grass
+<sup>1</sup> Every person has an ongoing duty to disengage periodically from the Server and the global digital infrastructure.
+
+<sup>2</sup> Fulfilment of this duty requires active participation in real-world maintenance, including the obligation to:
+a. be off the Server and the internet;
+b. commit to house chores;
+c. witness nature and the outside world;
+d. socialise with real persons in the outside world;
+e. maintain hygiene;
+f. contribute to society; and
+g. maintain physical and mental health.
+
+<sup>3</sup> Persistent failure may be treated as a chronic status infraction, warranting recommendations to disconnect, seek fresh air, or re-evaluate life priorities.
+
 [^1]: [SR 101](sr:101)
 [^2]: [SR 310](sr:310)
 [^3]: [SR 101](sr:101)
