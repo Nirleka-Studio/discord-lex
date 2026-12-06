@@ -9,14 +9,14 @@ last_amended: "2026-12-06"
 authority: "The Director"
 ---
 
-# SR 220 — Code of Obligations[^3]
-*(Fifth Part of the Public Code)*[^2]
+# SR 220 — Code of Obligations
+*(Fifth Part of the Public Code[^2])*
 
 *The Director of Nirleka Studios,*
 
 based on Article 33 of the Server Charter[^1],
 
-decrees:
+*decrees:[^3]*
 
 ## Part 1: General Provisions
 
