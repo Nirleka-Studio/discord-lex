@@ -2,7 +2,7 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "DRAFT 5.0.0"
+version: "5.0.0"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
 last_amended: "2026-12-05"
@@ -348,7 +348,7 @@ g. maintain physical and mental health.
 
 ## Part 4: Property Law[^5]
 
-[^5]: A note from the Director: DRAFT THIS SHIT NOW
+[^5]: Awaiting draft to be passed from the Chief Minister since 6 Dec. 2026.
 
 [^1]: [SR 101](sr:101)
 [^2]: [SR 310](sr:310)
