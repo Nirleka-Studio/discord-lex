@@ -208,100 +208,129 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 ## Part 3: Standards of Conduct
 
-### Title 1: Standards of Conduct
+### Title 1: General Principles Between persons
 
-#### Chapter 1: General Provisions
+#### Chapter 1: A Person and the Other
 
-##### Section 1: Dignity
+##### Art. 26 Interaction between persons
+A person must interact with others in a way that, in light of the context and their relationship, does not unreasonably harm, distress, or pressure them.
 
-###### Art. 26 Human dignity
-Every person must respect the human dignity of others.
+#### Chapter 2: Consent
 
-##### Section 2: The Community and Server
+##### Art. 27 Consent
+<sup>1</sup> Conduct is not unlawful to the extent the person concerned has consented to it.
 
-###### Art. 27 Consideration for the community
-<sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
+<sup>2</sup> Consent must be given freely by a person with sound judgment who understands what they are consenting to, and must be reasonably specific to the conduct and setting. It may be express or inferred from the circumstances and the parties' dealings.
 
-<sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
+<sup>3</sup> Consent obtained by coercion, deception, or a mistake that the other person caused or ought to have recognised is not valid.
 
-###### Art. 28 Use of Server facilities and systems
-Every person must use Server facilities, systems, and processes as intended and in good faith.
+##### Art. 28 Withdrawal
+<sup>1</sup> Consent may be withdrawn at any time without giving reasons.
 
-#### Chapter 2: Representation and Honesty
+<sup>2</sup> A person who knows or ought to know that consent has been withdrawn must stop.
 
-##### Art. 29 Representation of facts
-<sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
+<sup>3</sup> Consent to conduct of one kind or degree does not extend to conduct of a materially different kind or degree.
 
-<sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
+##### Art. 29 Limits of consent
+Consent does not justify conduct that affects persons who have not consented, that the law or the platform's guidelines prohibit regardless of consent, or that goes beyond what the person concerned could reasonably be understood to have agreed to.
+
+##### Art. 30 Opt-in facilities
+A designated facility may declare a style of interaction. Participation in it is consent only to the declared style, and remains subject to withdrawal and to the limits of consent.
+
+##### Art. 31 Assessment
+In deciding whether conduct breaches this Part, the interpreting authority weighs in particular the context, the relationship and history of the persons, any consent given, the effect on persons concerned and on others who encounter the conduct, repetition and persistence, any imbalance of power, and proportionality.
+
+### Title 2: Representation and Honesty
+
+#### Art. 32 Representation of facts
+<sup>1</sup> Every person must represent a factual claim truthfully and in a way that does not mislead. A person who learns that they represented a fact incorrectly must correct it.
+
+<sup>2</sup> Every person must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
 
 <sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
 
-##### Art. 30 Reliance on claims
-Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
+#### Art. 33 Reliance on claims
+Every person must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
 
-#### Chapter 3: Contents
+### Title 3: Contents
 
-##### Section 1: General Principles
+#### Chapter 1: Definition
 
-###### Art. 31 Content
+##### Art. 34 Content
 Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
 
-###### Art. 32 Appropriateness of content
+#### Chapter 2: Depictions and Placement of Contents
+
+##### Section 1: Placement and Context
+
+###### Art. 35 Appropriateness of content
 All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
 
-###### Art. 33 Restriction of access
+###### Art. 36 Restriction of access
 All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
 
 ##### Section 2: Restricted Contents
 
-###### Art. 34 Sensitive content
+###### Art. 37 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
 
 <sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
 
-###### Art. 35 Prohibited content
+###### Art. 38 Prohibited content
 <sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
 a. sexual arousal or gratification; or
 b. to shock, degrade, or glorify real suffering or harm.
 
 <sup>2</sup> Content that sexualises a minor is always prohibited.
 
-###### Art. 36 Restricted content
-<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 35, may be shared only:
+###### Art. 39 Restricted content
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not otherwise prohibited, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
 <sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
 
-###### Art. 37 Content outside scope
+###### Art. 40 Content outside scope
 Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
 
-###### Art. 38 Presentation
+###### Art. 41 Presentation
 Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
 
 ##### Section 3: Other Prohibited Contents
 
-###### Art. 39 Prohibition of destructive and illegal materials
+###### Art. 42 Prohibition of destructive and illegal materials
 <sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
 
 <sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
 
-###### Art. 40 Protection of devices and data
+###### Art. 43 Protection of devices and data
 <sup>1</sup> A person must not create, distribute, or facilitate any material intended or likely to compromise the security, operation, or access controls of another person's system or data.
 
 <sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
 
-#### Chapter 4: Affirmative Duties
+#### Chapter 3: The Community and Server
 
-##### Art. 41 Duty to report
+##### Section 1: General Principles
+
+###### Art. 44 Consideration for the community
+<sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
+
+<sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
+
+###### Art. 45 Use of Server facilities and systems
+Every person must use Server facilities, systems, and processes as intended and in good faith.
+
+##### Section 2: Affirmative Duties for the Community
+
+##### Art. 46 Duty to report
 <sup>1</sup> Every person has the duty to report serious unlawful actions or materials under applicable real-world or Server laws that they know of to the appropriate competent authorities.
 
 <sup>2</sup> This does not apply where reporting would incriminate them or place them at risk of harm.
 
-##### Art. 42 Duty to help
+##### Art. 47 Duty to help
 Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
 
-##### Art. 43 Duty to touch grass
+##### Art. 48 Duty to touch grass
 <sup>1</sup> Every person has an ongoing duty to disengage periodically from the Server and the global digital infrastructure.
 
 <sup>2</sup> Fulfilment of this duty requires active participation in real-world maintenance, including the obligation to:
