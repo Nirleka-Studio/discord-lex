@@ -19,7 +19,7 @@ You might be reading this on our site, GitHub, or plain text, and you may notice
 
 We operate on a rule of law, not rule of vibes. And we have separate laws governing and outlining procedures and matters to keep things tidy and to let members know what we do and to let Administrators know how to do their zero-salary job.
 
-You also have rights. Shocking, we know. Where other Discord servers operate like pure dictatorships, we operate on a dictatorship with standards. You may see your rights as outlined in our Server Charter[^1].
+You also have rights. Shocking, we know. Where other Discord servers operate like pure dictatorships, we operate on a dictatorship with standards. You may see your general rights outlined in our Server Charter[^1].
 
 Here, the "Public Code" mainly serves as the general rules governing members and the horizontal relationship between them. The exact offences and their punishments are outlined by the Penal Code[^2], protecting members from arbitrary punishments.
 
