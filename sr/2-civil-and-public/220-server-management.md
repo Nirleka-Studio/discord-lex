@@ -10,11 +10,11 @@ authority: "The Director"
 ---
 
 # SR 220 — Code of Obligations
-*(Fifth Part of the Public Code[^2])*
+*(Fifth Part of the Public Code[^1])*
 
 *The Director of Nirleka Studios,*
 
-based on Article 33 of the Server Charter[^1],
+based on Article 33 of the Server Charter[^2],
 
 *decrees:[^3]*
 
@@ -106,6 +106,6 @@ No right to claim anything back arises where the transfer was made with the inte
 
 <sup>2</sup> Where the unjust enrichment consists of an unfulfilled claim or duty against the affected person, that person may refuse to carry it out even after the time limit to claim back an enrichment has passed.
 
-[^1]: [SR 101](sr:101)
-[^2]: [SR 210](sr:210)
+[^1]: [SR 210](sr:210)
+[^2]: [SR 101](sr:101)
 [^3]: Originally enacted on 31 Aug. 2026 as the "Server Management Code", replaced by the Director on 6 Dec. 2026 as the "Code of Obligations" effective since 6 Dec. 2026.
