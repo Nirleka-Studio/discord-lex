@@ -2,7 +2,7 @@
 sr_id: "SR 110"
 title: "The Publications Act"
 abbreviation: "PA"
-version: "1.0.1"
+version: "1.1.1"
 category: "Constitutional Law"
 enacted_date: "2026-12-05"
 last_amended: "2026-12-05"
@@ -72,7 +72,9 @@ Unless Article 15, paragraph 2 of the Charter[^3] applies, an act is judged unde
 ## Chapter 3: Integrity
 
 ### Art. 9 Archive
-Superseded and repealed versions must remain publicly accessible. Rewriting or deleting published history is prohibited.
+<sup>1</sup> Superseded and repealed versions must remain publicly accessible. Rewriting or deleting published history is prohibited.
+
+<sup>2</sup> The Director may override paragraph 1, subject to review by the Secretary.
 
 ### Art. 10 Disputes
 The Secretary decides which version applies or whether a change is valid.
