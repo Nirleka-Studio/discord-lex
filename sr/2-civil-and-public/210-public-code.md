@@ -322,15 +322,15 @@ Every person must use Server facilities, systems, and processes as intended and 
 
 ##### Section 2: Affirmative Duties for the Community
 
-##### Art. 46 Duty to report
+###### Art. 46 Duty to report
 <sup>1</sup> Every person has the duty to report serious unlawful actions or materials under applicable real-world or Server laws that they know of to the appropriate competent authorities.
 
 <sup>2</sup> This does not apply where reporting would incriminate them or place them at risk of harm.
 
-##### Art. 47 Duty to help
+###### Art. 47 Duty to help
 Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
 
-##### Art. 48 Duty to touch grass
+###### Art. 48 Duty to touch grass
 <sup>1</sup> Every person has an ongoing duty to disengage periodically from the Server and the global digital infrastructure.
 
 <sup>2</sup> Fulfilment of this duty requires active participation in real-world maintenance, including the obligation to:
@@ -343,6 +343,12 @@ f. contribute to society; and
 g. maintain physical and mental health.
 
 <sup>3</sup> Persistent failure may be treated as a chronic status infraction, warranting recommendations to disconnect, seek fresh air, or re-evaluate life priorities.
+
+---
+
+## Part 4: Property Law[^5]
+
+[^5]: A note from the Director: DRAFT THIS SHIT NOW
 
 [^1]: [SR 101](sr:101)
 [^2]: [SR 310](sr:310)
