@@ -240,24 +240,56 @@ A person is not bound by an obligation conditioned on knowledge of a fact unless
 
 #### Chapter 3: Persons Holding Obligations
 
-##### Art. 30 Conflict of duties
+##### Art. 30 Availability
+<sup>1</sup> A person is released from performing an obligation for so long as they are reasonably unavailable from acting.
+
+<sup>2</sup> When availability resumes, the obligation must be performed without undue delay, unless its purpose has lapsed.
+
+<sup>3</sup> Where urgent action is required, another capable person may act in place of the unavailable person.
+
+##### Art. 31 Conflict of duties
 <sup>1</sup> Where two valid obligations conflict such that both cannot be fulfilled simultaneously, the person bound by them must weigh the competing interests in good faith and fulfill the obligation protecting the higher interest.
 
 <sup>2</sup> Obligations arising under applicable real-world law and the protection of fundamental safety take precedence over ordinary Server obligations.
 
 <sup>3</sup> Acting reasonably to resolve a conflict of duties in good faith does not constitute a breach of the subordinate obligation.
 
-##### Art. 31 Delegation of duties
+##### Art. 32 Delegation of duties
 <sup>1</sup> Unless an obligation is strictly personal in nature, a person may fulfill it through another authorised person or an automated tool.
 
 <sup>2</sup> The delegating person remains responsible for ensuring that the delegate or tool is reasonably suited for the task.
 
-##### Art. 32 Availability
-<sup>1</sup> A person is released from performing an obligation for so long as they are reasonably unavailable from acting.
+#### Chapter 4: Obligations Deriving From Unjust Enrichment
 
-<sup>2</sup> When availability resumes, the obligation must be performed without undue delay, unless its purpose has lapsed.
+##### Art. 33 Duty to return unjust enrichment
+<sup>1</sup> A person who gains an unjust enrichment at the expense of another person or of the Server must return or restore what was gained.
 
-<sup>3</sup> Where urgent action is required, another capable person may act in place of the unavailable person.
+<sup>2</sup> This duty applies in particular where a benefit is received without valid legal ground, for a purpose that is never fulfilled, or on a legal ground that later ceases to exist.
+
+##### Art. 34 Voluntary transfers not owed
+<sup>1</sup> A person who voluntarily gives a benefit or asset that is not owed may claim it back only by proving they acted under a mistake whether it was owed.
+
+<sup>2</sup> Claiming it back is barred where the transfer was made out of a moral or community duty, or to satisfy an obligation that can no longer be legally enforced.
+
+##### Art. 35 Loss of enrichment and bad faith
+<sup>1</sup> The duty to return what was gained does not apply to the extent the recipient no longer holds the enrichment when return is demanded, unless the recipient got rid of or used it in bad faith or had reason to expect it would have to be returned.
+
+<sup>2</sup> Receiving a benefit through an obvious mistake or a disputed transfer puts the recipient on notice that return may be required, unless the circumstances show otherwise.
+
+##### Art. 36 Costs and additions
+<sup>1</sup> A recipient who must return an asset is entitled to be paid back for necessary costs spent to keep it from being lost or damaged.
+
+<sup>2</sup> A recipient who received the asset in good faith is also entitled to be paid back for reasonable costs that increased its value, up to the added value still remaining when it is returned.
+
+<sup>3</sup> For other additions or changes, the recipient cannot claim payment, but may remove what they added before returning the asset if doing so does not damage the asset or disrupt Server systems.
+
+##### Art. 37 Unlawful or abusive transfers
+No right to claim anything back arises where the transfer was made with the intent to bring about an unlawful act, a breach of Server law, or an abusive or bad-faith result.
+
+##### Art. 38 Time limits and refusal to perform
+<sup>1</sup> A claim for unjust enrichment is barred if not brought within a reasonable time after the person entitled to claim learns of the claim and who the recipient is, and in all cases after the time limit set by Server law expires.
+
+<sup>2</sup> Where the unjust enrichment consists of an unfulfilled claim or duty against the affected person, that person may refuse to carry it out even after the time limit to claim back an enrichment has passed.
 
 ### Title 2: Standards of Conduct
 
@@ -265,79 +297,79 @@ A person is not bound by an obligation conditioned on knowledge of a fact unless
 
 ##### Section 1: Dignity
 
-###### Art. 33 Human dignity
+###### Art. 39 Human dignity
 Every person must respect the human dignity of others.
 
 ##### Section 2: The Community and Server
 
-###### Art. 34 Consideration for the community
+###### Art. 40 Consideration for the community
 <sup>1</sup> A person must not use the Server in a way that unreasonably burdens others' use of it or disrupts its ongoing life.
 
 <sup>2</sup> A person must not impose on others content, volume, or promotion they have not agreed to receive and which the setting does not reasonably call for.
 
-###### Art. 35 Use of Server facilities and systems
+###### Art. 41 Use of Server facilities and systems
 Every person must use Server facilities, systems, and processes as intended and in good faith.
 
 #### Chapter 2: Representation and Honesty
 
-##### Art. 36 Representation of facts
+##### Art. 42 Representation of facts
 <sup>1</sup> Every member must represent a factual claim truthfully. A member who learns that they represented a fact incorrectly must correct it.
 
 <sup>2</sup> Every member must make a reasonable effort to verify the truthfulness of a claim before representing it, as the matter reasonably requires.
 
 <sup>3</sup> This does not apply to representations that a reasonable person would recognise as humorous, inaccurate, or untrue.
 
-##### Art. 37 Reliance on claims
+##### Art. 43 Reliance on claims
 Every member must make a reasonable effort to verify the truthfulness of a claim before committing an act based on that claim.
 
 #### Chapter 3: Contents
 
 ##### Section 1: General Principles
 
-###### Art. 38 Content
+###### Art. 44 Content
 Content encompasses any expression, communication, or media made accessible within or in connection with this Server, regardless of its form, source, or permanence.
 
-###### Art. 39 Appropriateness of content
+###### Art. 45 Appropriateness of content
 All content must be appropriate in the context and circumstance that it is placed and to the persons in that circumstance.
 
-###### Art. 40 Restriction of access
+###### Art. 46 Restriction of access
 All content must have its access restricted in a way the content reasonably requires so that it cannot be accessed by persons who have not consented or who it is inappropriate for.
 
 ##### Section 2: Restricted Contents
 
-###### Art. 41 Sensitive content
+###### Art. 47 Sensitive content
 <sup>1</sup> Sensitive content is content of a sexual, violent, or otherwise disturbing character that a reasonable person would expect to offend or distress others, or to be unsuitable for minors.
 
 <sup>2</sup> Whether content is sensitive, and how it is treated, is determined by its function, context, and likely effect on those who encounter it, not by its subject alone.
 
-###### Art. 42 Prohibited content
+###### Art. 48 Prohibited content
 <sup>1</sup> Sensitive content is prohibited where its predominant function or effect is:
 a. sexual arousal or gratification; or
 b. to shock, degrade, or glorify real suffering or harm.
 
 <sup>2</sup> Content that sexualises a minor is always prohibited.
 
-###### Art. 43 Restricted content
-<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 42, may be shared only:
+###### Art. 49 Restricted content
+<sup>1</sup> Sensitive content that serves a genuine educational, medical, artistic, journalistic, or comparable purpose, and is not prohibited under Article 48, may be shared only:
 a. in a designated facility, where its character is principally sexual or intimate; or
 b. elsewhere, concealed and accompanied by a notice sufficient for others to decide whether to view it, where its character is principally disturbing.
 
 <sup>2</sup> Where it is doubtful whether content is prohibited or restricted, it is treated as restricted.
 
-###### Art. 44 Content outside scope
+###### Art. 50 Content outside scope
 Content is not sensitive where, in the context, a reasonable person would not be offended or distressed by it, in particular where it is crude or childish in nature, or appears incidentally and briefly within other material and is concealed or removed upon request.
 
-###### Art. 45 Presentation
+###### Art. 51 Presentation
 Content does not lose its character because it is presented as humour, fiction, or stylisation, or is partially concealed or reached indirectly, where a reasonable person would still perceive that character.
 
 ##### Section 3: Other Prohibited Contents
 
-###### Art. 46 Prohibition of destructive and illegal materials
+###### Art. 52 Prohibition of destructive and illegal materials
 <sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
 
 <sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
 
-###### Art. 47 Protection of devices and data
+###### Art. 53 Protection of devices and data
 <sup>1</sup> A person must not create, distribute, or facilitate any material intended or likely to compromise the security, operation, or access controls of another person's system or data.
 
 <sup>2</sup> Measures taken for system security, authorised testing, education, or reporting are exempt.
