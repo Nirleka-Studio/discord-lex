@@ -2,10 +2,10 @@
 sr_id: "SR 320"
 title: "Administration Disciplinary Code"
 abbreviation: "ADC"
-version: "1.7.10"
+version: "2.0.0"
 category: "Penal Law"
 enacted_date: "2026-09-11"
-last_amended: "2026-11-15"
+last_amended: "2026-12-08"
 authority: "The Director"
 ---
 
@@ -14,164 +14,146 @@ authority: "The Director"
 
 *The Director of Nirleka Studios,*
 
-based on Article 2 and 32 of the Server Charter[^1],
+based on Article 2 and 33 of the Server Charter[^1],
 
 decrees:
 
-## Chapter 1: General Provisions
+## Part 1: General Provisions
 
-### Section 1: Fundamentals
+### Title 1: Scope of Application
 
-#### Art. 1 No penalty without a law
-A penalty or measure may only be imposed for an act that has been expressly declared to be an offence by law.
+#### Art. 1 The law
+Every Administrator is subject to ordinary penal law and Server law.
 
 #### Art. 2 Scope
 <sup>1</sup> This Code applies to any offence committed by any Administrator on or after the date it comes into force.
 
 <sup>2</sup> For offences committed before the date this Code comes into force, the regulations and penalties in effect at the time of the offence apply.
 
-#### Art. 2a Offences defined elsewhere
+#### Art. 3 Offences defined elsewhere
 Unless stated otherwise, where an offence is defined in another law other than this Code, this Code applies.
 
-#### Art. 3 Prohibition of double jeopardy
-No person who has been convicted or acquitted in the Server by a final legally binding judgment may be prosecuted again for the same offence.
+#### Art. 4 Penal law in general
+Unless stated otherwise, prosecution rules for regular members apply to this Code.
 
-#### Art. 4 An Administrator
-An Administrator is a member of Administration, including the positions defined in Chapter 2 of the Server Charter[^2], and their appointed staff.
+### Title 2: Terms and Liability
 
-#### Art. 5 Equality
-The persons subject to penal laws for the Administration remains subject to ordinary penal laws and other Server laws.
+#### Art. 5 Terms
+<sup>1</sup> *"Administrator"* has the meaning given in Article 17 of the Server Charter[^1].
 
-### Section 2: Intent and Negligence
+<sup>2</sup> *"Agent"*, *"account"*, and *"content"* have the meanings given in the Public Code[^3].
 
-#### Art. 6 Terms
-<sup>1</sup> Unless the law expressly provides otherwise, an offence is punishable only if it is committed intentionally.
+#### Art. 6 Unlawful order
+An order is lawful if the person giving it has the power to give it and carrying it out does not violate the law.
 
-<sup>2</sup> A person commits an offence intentionally if they carry out the act with knowledge and intent. It is also intentional if the perpetrator considers the commission of the offence to be possible and accepts its occurrence.
+#### Art. 7 Intent and negligence
+<sup>1</sup> Unless the law provides otherwise, only intentional conduct is punishable.
 
-<sup>3</sup> A person commits an offence negligently if they fail to consider or take into account the consequences of their conduct due to a breach of their duty of care. Negligence is inadvertent if the offender fails to exercise the caution to which they are obliged under the circumstances and according to their personal situation.
+<sup>2</sup> A person acts negligently if they fail to act with the care and caution that the circumstances reasonably require.
 
-#### Art. 7 Mistake of fact
-<sup>1</sup> If the offender acts under a mistaken appreciation of the facts, judicial authority must judge the act according to the facts as the offender believed them to be.
+## Part 2: Specific Provisions
 
-<sup>2</sup> If the offender could have avoided the mistake had they exercised due care, they are punishable for negligence if the negligent commission of the act is an offence.
+### Title 1: Abuse of Powers
 
-#### Art. 8 Acts authorised by law
-A person acts lawfully if their conduct is required or authorised by law, even if that conduct would otherwise constitute an offence under this Code or any other law.
+#### Art. 8 Abuse of authority
+<sup>1</sup> Any Administrator who uses their powers to gain an unlawful advantage, or to cause unlawful harm, is punished by suspension, demotion, or removal from position.
 
-### Section 3: Participation
+<sup>2</sup> In serious cases, a permanent ban is imposed.
 
-#### Art. 9 Incitement and complicity
-<sup>1</sup> A person who intentionally induces another person to commit an offence (inciter) is liable to the same penalty as the principal perpetrator.
+#### Art. 9 Exceeding powers
+Any Administrator who exercises a power not assigned to their position is punished by a fine, suspension, or demotion.
 
-<sup>2</sup> A person who intentionally assists another person in committing an offence (accomplice) is subject to a mitigated penalty.
+#### Art. 10 Unlawful punishment or measure
+<sup>1</sup> Any Administrator who punishes a person or takes a measure without lawful grounds, or in a clearly disproportionate manner, is punished by a fine, suspension, or demotion.
 
-#### Art. 10 Attempt
-<sup>1</sup> An attempt occurs when a person initiates the execution of an offence but fails to complete it.
+<sup>2</sup> If the Administrator acts negligently, a timeout or fine is imposed.
 
-<sup>2</sup> An attempt is punishable only if the offence itself is punishable when committed intentionally. Judicial authority may mitigate the penalty for an attempted offence.
+#### Art. 11 Self-dealing and bribery
+Any Administrator who grants an unauthorised benefit to themselves or another, or solicits or accepts an undue advantage in connection with their duties, is punished by demotion, removal from position, or a ban.
 
-<sup>3</sup> A person who voluntarily abandons the execution of an offence or prevents its completion is punished for the attempt.
+### Title 2: Duties and Orders
 
-### Section 4: Terminology
+#### Art. 12 Failure to perform duties
+<sup>1</sup> Any Administrator who fails to perform a duty imposed on them by law is punished by a fine, suspension, or demotion.
 
-#### Art. 11 Moderation action
-<sup>1</sup> A moderation action is any exercise of administrative or technical power that restricts, alters, removes, or penalises a member’s ability to participate, communicate, or access features within the Server.
+<sup>2</sup> If the failure is negligent, a timeout or fine is imposed.
 
-<sup>2</sup> Moderation actions include, in particular:
-a. timeouts, mutes, and suspensions;
-b. the deletion, modification, or hiding of messages or content;
-c. the revocation of permissions or roles; and
-d. the imposition of fines, kicks, or bans.
+#### Art. 13 Failure to delete or ban
+<sup>1</sup> Any Administrator who fails to delete content or ban an account as required by the Administration Codes[^4] is punished by a fine, suspension, or demotion.
 
-## Chapter 2: Penalties and Measures
+<sup>2</sup> If the content is illegal or endangers a person, a suspension or removal from position is imposed.
 
-### Art. 12 Timeout
-<sup>1</sup> A timeout deprives an Administrator of the ability to:
-a. interact with other members on the Server;
-b. alter any Server features or configurations; and
-c. exercise any power or technical privilege attached to their position.
+#### Art. 14 Failure to report severe illegal materials
+Any Administrator who fails to report severe illegal materials as required by Article 23 of the Server Charter[^1] is punished by suspension, removal from position, or a ban.
 
-<sup>2</sup> A timeout must be imposed for a minimum duration of 1 hour and a maximum duration of 28 days.
+#### Art. 15 Disobeying a lawful order
+Any Administrator who refuses or fails to carry out a lawful order is punished by a fine, suspension, or demotion.
 
-<sup>3</sup> The native Discord timeout feature may be used to execute this measure.
+#### Art. 16 Obeying an unlawful order
+<sup>1</sup> Any Administrator who carries out an order they know to be unlawful is punished by suspension, demotion, or removal from position.
 
-### Art. 13 Suspension
-<sup>1</sup> A suspension deprives an Administrator of the right to exercise any administrative, technical, or judicial power derived from their position for a specified period not exceeding 90 days.
+<sup>2</sup> If the Administrator refuses such an order, no penalty is imposed for the refusal.
 
-<sup>2</sup> During a suspension, the Administrator retains their position but loses access to administrative channels, logs, and permission sets.
+#### Art. 17 Giving an unlawful order
+Any Administrator who gives an order they know to be unlawful is punished by suspension, demotion, or removal from position.
 
-### Art. 14 Removal from position
-<sup>1</sup> Removal from position consists of the permanent revocation of the Administrator’s specific role, title, and assigned duties within the Administration.
+#### Art. 18 Conflict of interest and dual positions
+Any Administrator who decides a matter in which they have a personal interest, or holds positions in breach of Article 18 of the Server Charter[^1], is punished by a fine, suspension, or demotion.
 
-<sup>2</sup> A person removed from position under this Article may not be reappointed to an administrative role for a period of at least 4 months.
+#### Art. 19 Unlawful ordinance
+Any Administrator who issues an ordinance they know to be beyond their authority or contrary to Article 39 of the Server Charter[^1] is punished by suspension, demotion, or removal from position.
 
-### Art. 15 Demotion
-A demotion consists of stripping the Administrator of their current tier or rank and assigning them to a lower subordinate role within the Administration hierarchy.
+### Title 3: Offences against Persons
 
-### Art. 16 Fine
-<sup>1</sup> A fine is a financial penalty imposing a fixed liability in Nirleka francs (₣) on the convicted Administrator, in accordance with Article 2, Paragraph 2 and Article 6 of the Economy Act[^3].
+#### Art. 20 Harassment and coercion
+Any Administrator who uses their position to harass, intimidate, or coerce a person is punished by suspension, removal from position, or a ban.
 
-<sup>2</sup> The execution of a fine takes place through the immediate and automatic deduction of the specified amount from the Administrator’s account balance by the competent authority. If the account balance is insufficient to satisfy the full amount, the remaining sum constitutes a binding debt against the member, resulting in a negative balance.
+#### Art. 21 Arbitrary treatment
+Any Administrator who treats a person arbitrarily or in bad faith in an official matter is punished by a fine, suspension, or demotion.
 
-<sup>3</sup> Unless an article in Chapter 3 explicitly provides for a fixed fine, a fine is imposed:
-a. as a standalone penalty of not less than 100₣ and not more than 5,000₣; or
-b. as a supplementary penalty alongside a timeout, suspension, or demotion.
+#### Art. 22 Denial of rights
+Any Administrator who obstructs a person's right to petition, appeal, be heard, access records, or be informed of their punishment is punished by a fine, suspension, or demotion.
 
-<sup>4</sup> The authority determining the sentence assesses the amount of the fine taking into account:
-a. the severity of the offence; and
-b. the financial situation of the offender at the time of judgment.
+### Title 4: Information and Records
 
-<sup>5</sup> If the debt remains outstanding for more than 14 days following a final judgment, the authority may convert the unpaid balance into a suspension at a rate of 1 day of suspension for every 100₣ outstanding, up to a maximum of 30 days.
+#### Art. 23 Unlawful disclosure or use of data
+Any Administrator who discloses or uses personal data, or information restricted under Article 12 of the Server Charter[^1], without lawful grounds is punished by suspension, removal from position, or a ban.
 
-## Chapter 3: Offences
+#### Art. 24 Falsification or suppression of records
+Any Administrator who falsifies a record or evidence, or conceals or destroys it without lawful grounds, is punished by demotion, removal from position, or a ban.
 
-### Section 1: Offences Against Administrative Authority and Duties
+### Title 5: Accounts, Agents, and Server Integrity
 
-#### Art. 17 Neglect of duty
-An Administrator who, through gross negligence, fails to perform an administrative duty assigned to them by law or order, causing disruption to Server operations or administration, is punished with a timeout not exceeding 7 days, a fine not exceeding 10,000₣, or both.
+#### Art. 25 Sabotage
+<sup>1</sup> Any Administrator who intentionally damages or disrupts the Server, its facilities, or its systems is punished by removal from position, a ban, or a permanent ban.
 
-#### Art. 18 Disobeying a lawful order
-An Administrator who intentionally refuses or fails to execute a lawful directive or order issued by a superior administrative authority is punished with a timeout not exceeding 14 days, a fine not exceeding 2,500₣, or suspension.
+<sup>2</sup> If the damage is caused negligently, a timeout, fine, or suspension is imposed.
 
-#### Art. 19 Execution of an unlawful order
-<sup>1</sup> An Administrator who executes an order knowing, or under circumstances where they ought to have known, that the order violates Server law is punished with a timeout not exceeding 7 days or a fine not exceeding 10,000₣.
+#### Art. 26 Account security
+<sup>1</sup> Any Administrator who gives another person control of their account or administrative access without authorisation is punished by suspension, removal from position, or a ban.
 
-<sup>2</sup> If the Administrator acted under direct threat of retaliatory administrative action by a superior, the penalty may be mitigated or waived.
+<sup>2</sup> If the Administrator's account is compromised through their negligence, a timeout, fine, or suspension is imposed.
 
-#### Art. 20 Excess of official authority
-An Administrator who exercises an administrative, technical, or judicial power not granted to them by law, or who exercises a power in direct violation of express statutory restrictions, is punished with a suspension, a fine not exceeding 10,000₣, or removal from position.
+#### Art. 27 Misuse of agents
+<sup>1</sup> Any Administrator who adds, removes, or configures an agent without authorisation is punished by a fine, suspension, or demotion.
 
-### Section 2: Offences Against Administrative Records and Integrity
+<sup>2</sup> If an Administrator uses an agent to commit an offence, the penalty for that offence is imposed on the Administrator.
 
-#### Art. 21 Failure to log moderation actions
-An Administrator who carries out a moderation action without recording the required entry in the official audit log or designated record within the prescribed timeframe is punished with a fine not exceeding 1,000₣.
+<sup>3</sup> If an agent under an Administrator's control causes harm through their negligence, a timeout or fine is imposed.
 
-#### Art. 22 Tampering with moderation logs
-An Administrator who intentionally alters, falsifies, deletes, or conceals an official audit log, moderation record, or administrative entry is punished with a suspension, a fine not exceeding 10,000₣, or removal from position.
+### Title 6: Offences against PR
 
-#### Art. 23 Bribery
-<sup>1</sup> An Administrator who solicits, accepts, or promises to accept favours or any other personal advantage in exchange for performing or omitting an official administrative act is punished with removal from position and a fine of not less than 100,000₣.
+#### Art. 28[^5]
 
-<sup>2</sup> Whoever offers, promises, or grants an advantage to an Administrator to influence their official conduct is subject to penalties under ordinary Server law.
+### Title 7: Offences against Justice
 
-#### Art. 24 Abuse of power
-An Administrator who intentionally uses their administrative position, access privileges, or technical powers to secure an unlawful advantage for themselves or a third party, or to intentionally cause harm to a member, is punished with a suspension, a fine not exceeding 10,000₣, or removal from position.
+#### Art. 29 Obstruction and shielding
+Any Administrator who obstructs a proceeding, or shields a person from prosecution or punishment, is punished by suspension, demotion, or removal from position.
 
-### Section 3: Offences Against Member Rights and Public Order
-
-#### Art. 25 Unlawful moderation
-An Administrator who intentionally imposes a ban, kick, timeout, or other restriction on a member without a factual basis or legal ground provided by Server law is punished with a timeout not exceeding 14 days, a fine not exceeding 10,500₣, or suspension.
-
-#### Art. 26 Targeted harassment and personal hostility
-An Administrator who uses their official position or public communication channels to repeatedly insult, intimidate, dox, or publish private personal details of a member or another Administrator without consent is punished with a suspension, a fine not exceeding 5,000₣, or removal from position.
-
-#### Art. 27 Instigation of public disorder
-An Administrator who publicly incites members to violate Server law, disobey administrative orders, or disrupt official Server functions is punished with a suspension or removal from position.
-
-#### Art. 28[^4]
+#### Art. 30 Retaliation
+Any Administrator who retaliates against a person for reporting, petitioning, appealing, or giving evidence is punished by demotion, removal from position, or a ban.
 
 [^1]: [SR 101](sr:101)
-[^2]: [SR 101](sr:101)
-[^3]: [SR 610](sr:610)
-[^4]: Unlawfully repealed by the Director on 15 Nov. 2026, in force since 15 Nov. 2026. Repealed under coercion from the Chief Minister.
+[^3]: [SR 210](sr:210)
+[^4]: [SR 410](sr:410)
+[^5]: Unlawfully repealed by the Director on 15 Nov. 2026, in force since 15 Nov. 2026. Repealed under coercion from the Chief Minister.
