@@ -2,10 +2,10 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "5.0.0"
+version: "5.0.5"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
-last_amended: "2026-12-05"
+last_amended: "2026-12-11"
 authority: "The Director"
 repeals: "ARCH 110"
 ---
@@ -206,6 +206,8 @@ An account is presumed to be fully owned and controlled by one natural person un
 
 <sup>2</sup> Where no special provisions exist for agents, they are subject to the provisions governing accounts.
 
+---
+
 ## Part 3: Standards of Conduct
 
 ### Title 1: General Principles Between persons
@@ -299,7 +301,7 @@ Content does not lose its character because it is presented as humour, fiction, 
 ##### Section 3: Other Prohibited Contents
 
 ###### Art. 42 Prohibition of destructive and illegal materials
-<sup>1</sup> Promoting, facilitating, or providing actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature is prohibited.
+<sup>1</sup> A person must not promote, facilitate, or provide actionable instructions for illegal acts or materials that cause real-world harm to life, infrastructure, or nature.
 
 <sup>2</sup> Where a material serves dual or multipurpose functions, its display, promotion, or distribution is permitted only when strictly contextualised by its lawful utilisation and balanced by good faith adherence to applicable regulations and safety standards.
 
@@ -331,9 +333,9 @@ Every person must use Server facilities, systems, and processes as intended and 
 Every person has the duty to direct a person who expresses or exhibits signs of a health, medical, or mental well-being concern to available institutional help and approach the person with respect.
 
 ###### Art. 48 Duty to touch grass
-<sup>1</sup> Every person has an ongoing duty to disengage periodically from the Server and the global digital infrastructure.
+<sup>1</sup> Every person has the duty to disengage periodically from the Server and the global digital infrastructure.
 
-<sup>2</sup> Fulfilment of this duty requires active participation in real-world maintenance, including the obligation to:
+<sup>2</sup> A person fulfills this duty by active participation in real-world maintenance, including the obligation to:
 a. be off the Server and the internet;
 b. commit to house chores;
 c. witness nature and the outside world;
@@ -342,7 +344,7 @@ e. maintain hygiene;
 f. contribute to society; and
 g. maintain physical and mental health.
 
-<sup>3</sup> Persistent failure may be treated as a chronic status infraction, warranting recommendations to disconnect, seek fresh air, or re-evaluate life priorities.
+<sup>3</sup> A person who persistently fails this duty face no sanction, but may be treated as a chronic status infraction, warranting recommendations to disconnect, seek fresh air, or re-evaluate life priorities.
 
 ---
 
