@@ -2,7 +2,7 @@
 sr_id: "SR 210"
 title: "The Public Code"
 abbreviation: "Public Code"
-version: "5.0.5"
+version: "5.2.7"
 category: "Civil and Public Law"
 enacted_date: "2026-08-12"
 last_amended: "2026-12-11"
@@ -16,6 +16,8 @@ repeals: "ARCH 110"
 Welcome to Nirleka Studios.
 
 You might be reading this on our site, GitHub, or plain text, and you may notice we do not have a singular, long "rules" list compared to other Discord servers. Our rules here are named "laws". Most of the time you do not need to read all of them, but it is best to know basic stuff or else you may get confused over a warning, punishment, or measure.
+
+It is recommended you read the first few Articles in Part 1, and Part 3. The rest are purely operative rules.
 
 We operate on a rule of law, not rule of vibes. And we have separate laws governing and outlining procedures and matters to keep things tidy and to let members know what we do and to let Administrators know how to do their zero-salary job.
 
@@ -35,11 +37,11 @@ If you do not agree with this, you may leave the Server.
 
 All hail The Cat!
 
-The Director of Nirleka Studios,
+*The Director of Nirleka Studios,*
 
 based on Article 33 of the Server Charter[^3],
 
-decrees:
+*decrees:*
 
 ## Part 1: Introduction
 
@@ -348,9 +350,19 @@ g. maintain physical and mental health.
 
 ---
 
-## Part 4: Property Law[^5]
+## Part 4: Property Law
 
-[^5]: Awaiting draft to be passed from the Chief Minister since 6 Dec. 2026.
+### Title 1: General Principles
+
+#### Chapter 1: Property In General
+
+##### Art. 49 Virtual assets
+Every property is purely virtual in nature, except for the burden of wasted human time and effort.
+
+##### Art. 50 Trade for real-world value
+<sup>1</sup> Property must not be traded for real-world value.
+
+<sup>2</sup> All property transfers must occur exclusively through the virtual systems provided by the Server.
 
 [^1]: [SR 101](sr:101)
 [^2]: [SR 310](sr:310)
