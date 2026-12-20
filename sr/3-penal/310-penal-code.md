@@ -2,7 +2,7 @@
 sr_id: "SR 310"
 title: "Penal Code"
 abbreviation: "Penal Code"
-version: "5.0.0"
+version: "5.0.6"
 category: "Penal Law"
 enacted_date: "2026-08-11"
 last_amended: "2026-11-21"
@@ -227,7 +227,7 @@ Any member who pairs or depicts persons in a romantic or sexual circumstance wit
 ###### Art. 37 In general
 <sup>1</sup> Any member who discusses or depicts sexual matters outside a designated NSFW channel in a sexually explicit manner, or in a way whose predominant function is sexual arousal or gratification, is liable on complaint to a timeout of no more than 14 days.
 
-<sup>2</sup> Paragraph 1 does not apply to educational, medical, or supportive discussion, nor to humour or passing references that a reasonable person would not consider explicit.
+<sup>2</sup> This does not apply to educational, medical, or supportive discussion, nor to humour or passing references that a reasonable person would not consider explicit.
 
 #### Chapter 3: Violent, Disturbing, and Dangerous Materials
 
@@ -246,7 +246,7 @@ Any member who depicts violent or disturbing material, unless a special provisio
 ###### Art. 40 In general
 <sup>1</sup> Any person who provides instructions or methods for making a weapon, substance or device that is unlawful to make or designed to cause death or serious injury to many persons or without discrimination is punished by a permanent ban.
 
-<sup>2</sup> Paragraph 1 does not apply to the lawful use, maintenance or handling of a lawfully held item, or to educational, historical, artistic, or journalistic discussion that does not enable its making.
+<sup>2</sup> This does not apply to the lawful use, maintenance or handling of a lawfully held item, or to educational, historical, artistic, or journalistic discussion that does not enable its making.
 
 ###### Art. 41 Manufacturing and synthesis of illicit substances
 <sup>1</sup> Any person who provides an actionable instruction, recipe, formula, chemical synthesis method, or step-by-step guide for the creation, refinement, or mass production of:
@@ -256,7 +256,7 @@ c. an illegal prescription-only pharmaceutical
 
 is punished by a permanent ban.
 
-<sup>2</sup> Paragraph 1 does not apply to:
+<sup>2</sup> This does not apply to:
 a. general academic, historical, or educational discussions regarding pharmacology or chemistry;
 b. discussions regarding legal, over-the-counter medications or lawfully prescribed treatments; or
 c. informal references to common non-controlled substances consumed in accordance with applicable laws.
@@ -293,7 +293,7 @@ Any person who uses the Server to facilitate, promote, or give instruction for g
 
 <sup>2</sup> Any person who incites or organises targeted harassment or violent acts against a person or group inside or outside the Server is punished by a temporary or permanent ban.
 
-<sup>3</sup> Paragraph 1 does not apply if a reasonable person would interpret the statement as humorous or banter.
+<sup>3</sup> This does not apply if a reasonable person would interpret the statement as humorous or banter.
 
 ###### Art. 48 Coercion
 Any person who, by the use of force or the threat of serious detriment or other restriction of another's freedom to act compels another to carry out an act, to fail to carry out an act or to tolerate an act, is punished by a permanent ban.
@@ -363,7 +363,7 @@ Any person who evades or bypasses a penalty or measure imposed on them, or a res
 ###### Art. 61 Disobedience of judicial order
 <sup>1</sup> Any person who knowingly fails to comply with an order issued to them by a judicial authority is punished by a timeout of no less than 7 days and no more than 28, or a temporary ban.
 
-<sup>2</sup> Paragraph 1 applies only where the order was communicated to the person, expressly warned that non-compliance is punishable under this Article, and has not been suspended or set aside.
+<sup>2</sup> This applies only where the order was communicated to the person, expressly warned that non-compliance is punishable under this Article, and has not been suspended or set aside.
 
 #### Chapter 3: Treason
 
@@ -375,13 +375,10 @@ c. depose, delegitimise, or limit the powers of The Cat
 is punished by a timeout of no more than 14 days, or temporary ban.
 
 ##### Art. 63 Regular treason
-Any person who carries out an act with the aim, through the use of abuse or violence,
-
-of changing the Charter,
-
-of deposing the constitutionally appointed Server authorities or rendering them unable to exercise their powers, or
-
-of causing extraordinary technical or cultural damage to the Server, its facilities, and members,
+Any person who carries out an act with the aim, through the use of abuse or violence:
+a. of changing the Charter;
+b. of deposing the constitutionally appointed Server authorities or rendering them unable to exercise their powers; or
+c. of causing extraordinary technical or cultural damage to the Server, its facilities, and members
 
 is punished by a temporary or permanent ban.
 
