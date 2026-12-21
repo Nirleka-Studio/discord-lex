@@ -2,10 +2,10 @@
 sr_id: "SR 101"
 title: "Charter of the Nirleka Studios Discord Server"
 abbreviation: "Server Charter"
-version: "4.2.0"
+version: "4.3.0"
 category: "Constitutional Law"
 enacted_date: "2026-08-11"
-last_amended: "2026-11-30"
+last_amended: "2026-12-22"
 authority: "The Director"
 ---
 
@@ -211,6 +211,19 @@ b. create or dissolve investigative and judicial committees as regulated by law.
 <sup>1</sup> When the position is vacant, the Director may nominate a member as Secretary, subject to approval by a Server-wide vote.
 
 <sup>2</sup> The candidate is appointed upon receiving a majority of votes cast. If the candidate is not approved, the Director may propose another member.
+
+#### Art. 29a Impeachment of the Secretary
+<sup>1</sup> The Secretary may be impeached and removed from position through a Server-wide vote on grounds of loss of good standing under, abuse of judicial office, conflict of interest, or wilful failure to discharge duties under this Charter.
+
+<sup>2</sup> Removal requires:
+a. a petition signed by at least 20% of active members;
+b. a public poll lasting at least 6 days with Yes, No, and Abstain options;
+c. a quorum of 25% of active members; and
+d. a two-thirds majority of votes cast in favour.
+
+<sup>3</sup> Upon passage, the Secretary is removed immediately, loses all judicial and caretaker authority, and is barred from holding any Administration or judicial office for 6 months or permanently if for severe corruption.
+
+<sup>4</sup> A failed petition triggers a 30-day cooldown.
 
 ### Chapter 4: Referendums and Impeachment
 

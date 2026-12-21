@@ -2,10 +2,10 @@
 sr_id: "SR 311"
 title: "Penal Procedure Code"
 abbreviation: "ProNaCo, PPC"
-version: "2.22.2"
+version: "2.23.2"
 category: "Penal Law"
 enacted_date: "2026-09-10"
-last_amended: "2026-11-21"
+last_amended: "2026-12-21"
 authority: "The Director"
 repeals: "SR 415"
 ---
@@ -223,8 +223,9 @@ d. the remedy or order, if applicable.
 ##### Art. 30 Notice
 <sup>1</sup> A notice of punishment must clearly state:
 a. the offender;
-b. the exact provision of a law violated; and
-c. the punishment.
+b. the exact provision of a law violated;
+c. the reasons; and
+d. the punishment.
 
 <sup>2</sup> Including the offender in the notice may be simply established by mentioning the offender if present in the Server or channel.
 
