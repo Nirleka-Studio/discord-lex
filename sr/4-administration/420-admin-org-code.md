@@ -58,10 +58,10 @@ Every executive Administrator are responsible for enforcing the law.
 
 ##### Section 1: In General
 
-###### Art. 4 Platform permissions
+###### Art. 6 Platform permissions
 Where the law allows a person to do something, whether expressed directly or indirectly, that person must be given the ability to do so.
 
-###### Art. 5 General powers
+###### Art. 7 General powers
 <sup>1</sup> All Administrators may:
 a. view the Server Audit Log; and
 b. view the channels under the Administration category.
@@ -70,25 +70,25 @@ b. view the channels under the Administration category.
 a. delete messages; and
 b. manage the roles of members;
 
-###### Art. 6 Viewing special channels
+###### Art. 8 Viewing special channels
 <sup>1</sup> Every Administrator is entitled to communicate in a restricted channel accessible by Administrators only.
 
 <sup>2</sup> Where an Administrator's clearance permits, they may access channels designated for higher confidentiality tiers.
 
 ##### Section 2: Powers of the Administration
 
-###### Art. 7 Powers of Lance Administrators
+###### Art. 9 Powers of Lance Administrators
 A Lance Administrator may:
 a. timeout;
 b. kick; and
 c. ban.
 
-###### Art. 8 Powers of Senior Administrators
+###### Art. 10 Powers of Senior Administrators
 <sup>1</sup> A Senior Administrator has the powers of Lance Administrators.
 
 <sup>2</sup> A Senior Administrator may override administrative decisions and measures of lower ranks as the law allows.
 
-###### Art. 9 Powers of the Head Administrator
+###### Art. 11 Powers of the Head Administrator
 <sup>1</sup> The Head Administrator has all the powers Lance and Senior Administrators have.
 
 <sup>2</sup> The Head Administrator may:
@@ -96,7 +96,7 @@ a. manage features of the Server as their duties require them.
 
 ### Title 3: Appointments
 
-#### Art. 10 Appointments of Administrators
+#### Art. 12 Appointments of Administrators
 <sup>1</sup> The Director appoints and removes the Head Administrator.
 
 <sup>2</sup> The Head Administrator appoints and removes the Senior and Lance Administrators.
